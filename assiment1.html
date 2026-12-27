@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+
+    <link rel="stylesheet" href="assiment1.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Sudip Mandal</h1>
+        <p>Computer Science Student | Programmer | Tech Enthusiast</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about" class="profile">
+            <h2>About Me </h2>
+
+            <img src="C:\Users\KIIT\Documents\practice web development\WhatsApp Image 2026-12-27 at 11.09.05.jpeg" height="200" width="200"
+            >
+
+            <p>
+                Hello! I am Sudip, a Computer Science student
+                interested in programming, web development,
+                robotics and emerging technologies.
+            </p>
+        </section>
+
+        <section id="skills">
+            <h2>My Skills :</h2>
+
+            <ul>
+                <li>HTML & CSS</li>
+                <li>C and C++</li>
+                <li>Python</li>
+                <li>Database Fundamentals</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me :</h2>
+
+            <form >
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name"
+                       name="name" required
+                       placeholder="Enter your name">
+
+                <label for="email">Email:</label>
+                <input type="email" id="email"
+                       name="email" required
+                       placeholder="Enter your email">
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone"
+                       name="phone"
+                       pattern="[0-9]{10}"
+                       placeholder="10 digit number">
+
+                <label for="message">Message:</label>
+                <textarea id="message"
+                          name="message"
+                          required
+                          placeholder="Write your message"></textarea>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Sudip Mandal | All Rights Reserved</p>
+    </footer>    
+
+</body>
+</html>
